@@ -6,6 +6,7 @@ I publish a small, useful, and runnable AI-focused project here every week. Each
 
 | Date | Project | Summary |
 | --- | --- | --- |
+| 2026-12-27 | [LLM Response Check](projects/2026-12-27-llm-response-check/) | An offline CLI for deterministic required and forbidden phrase checks on LLM responses. |
 | 2026-12-20 | [Context Budget](projects/2026-12-20-context-budget/) | An offline CLI for checking LLM input and output token budgets. |
 | 2026-12-16 | [Prompt Vars](projects/2026-12-16-prompt-vars/) | An offline CLI that checks prompt templates for missing and unused variables. |
 | 2026-12-07 | [LLM Trace Summary](projects/2026-12-07-llm-trace-summary/) | An offline CLI that summarizes model token usage and failures from JSONL traces. |
